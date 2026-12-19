@@ -9,12 +9,12 @@ $packageArgs = @{
 }
 
 if ($avx2) {
-  $packageArgs.url64bit       = 'https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-x64.zip'
-  $packageArgs.checksum64     = '815ab45ec7f549abf87e6869584b506eab088e24225683957b7e150b47d6de30'
+  $packageArgs.url64bit       = 'https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-x64.zip'
+  $packageArgs.checksum64     = 'a0d14cdac6a3b97cb232fa0786fd371f2634241067e3e6b7f0ed73dcb3054511'
   $packageArgs.checksumType64 = 'sha256'
 } else {
-  $packageArgs.url64bit       = 'https://github.com/oven-sh/bun/releases/download/bun-v1.4.5/bun-windows-x64-baseline.zip'
-  $packageArgs.checksum64     = '3c081c73865e7a3453a9d514cc2ba3d699880621bcf67bb17241ff5194cb1d4b'
+  $packageArgs.url64bit       = 'https://github.com/oven-sh/bun/releases/download/bun-v1.5.0/bun-windows-x64-baseline.zip'
+  $packageArgs.checksum64     = 'b6f2774ac46a886adfc51882b1246fb2bc7ea54eda23de045877c09c65990238'
   $packageArgs.checksumType64 = 'sha256'
 }
 
